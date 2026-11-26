@@ -1,0 +1,14 @@
+# robots.txt — Bishop Balya College
+# Allow search engines to crawl public pages, block admin area
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /storage/
+Disallow: /process_application.php
+Disallow: /process_contact.php
+
+# Sitemap location
+Sitemap: http://localhost/Bishop-Balya/sitemap.xml

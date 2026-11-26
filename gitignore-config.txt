@@ -1,0 +1,36 @@
+# Bishop Balya College — Git Ignore
+
+# Uploaded files (user-generated content)
+uploads/*
+!uploads/.gitkeep
+
+# Storage (session data, logs, cache)
+storage/*
+!storage/.gitkeep
+
+# Database exports
+database/*.sql
+!database/schema.sql
+
+# Sensitive config (keep template, ignore local overrides)
+includes/config.local.php
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error.log
+
+# Temporary files
+*.tmp
+*.bak
